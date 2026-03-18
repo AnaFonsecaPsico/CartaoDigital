@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cartão Digital - Ana Paula Iannuzzo Fonseca</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background:
+        radial-gradient(circle at top left, rgba(125, 171, 171, 0.20), transparent 28%),
+        radial-gradient(circle at bottom right, rgba(197, 172, 110, 0.18), transparent 26%),
+        linear-gradient(180deg, #f7f2ea 0%, #f3ede4 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #463b35;
+      padding: 20px;
+    }
+    .card {
+      width: 100%;
+      max-width: 430px;
+      min-height: 760px;
+      background: rgba(255,255,255,0.78);
+      backdrop-filter: blur(4px);
+      border: 1px solid rgba(120, 110, 95, 0.14);
+      border-radius: 28px;
+      box-shadow: 0 18px 48px rgba(61, 49, 40, 0.12);
+      overflow: hidden;
+      position: relative;
+    }
+    .card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(140deg, rgba(89, 145, 149, 0.10), transparent 30%),
+        radial-gradient(circle at 88% 12%, rgba(209, 181, 118, 0.20), transparent 10%),
+        radial-gradient(circle at 10% 14%, rgba(89, 145, 149, 0.14), transparent 12%);
+      pointer-events: none;
+    }
+    .top {
+      padding: 44px 30px 18px;
+      position: relative;
+    }
+    .accent {
+      width: 82px;
+      height: 6px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, #6e9ea0, #c9a96f);
+      margin-bottom: 22px;
+    }
+    h1 {
+      margin: 0 0 14px 0;
+      font-size: 2rem;
+      line-height: 1.1;
+      letter-spacing: -0.02em;
+      color: #3b312c;
+    }
+    .sub {
+      font-size: 1.06rem;
+      line-height: 1.5;
+      color: #5c5048;
+      margin: 0 0 18px 0;
+      font-weight: 600;
+    }
+    .details {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: 12px;
+    }
+    .details li {
+      background: rgba(255,255,255,0.72);
+      border: 1px solid rgba(123, 111, 98, 0.10);
+      border-radius: 18px;
+      padding: 14px 16px;
+      font-size: 0.97rem;
+      line-height: 1.45;
+      color: #5b4f48;
+    }
+    .section {
+      padding: 12px 30px 30px;
+      position: relative;
+    }
+    .label {
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: #8a786b;
+      margin-bottom: 12px;
+      font-weight: 700;
+    }
+    .contact {
+      display: grid;
+      gap: 14px;
+    }
+    .button {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      text-decoration: none;
+      padding: 18px 18px;
+      border-radius: 18px;
+      background: #fffdf9;
+      color: #433832;
+      border: 1px solid rgba(100, 89, 80, 0.10);
+      box-shadow: 0 8px 20px rgba(60, 49, 40, 0.05);
+      transition: transform 0.18s ease, box-shadow 0.18s ease;
+    }
+    .button:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 12px 24px rgba(60, 49, 40, 0.08);
+    }
+    .button-left {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      min-width: 0;
+    }
+    .icon {
+      width: 46px;
+      height: 46px;
+      border-radius: 14px;
+      display: grid;
+      place-items: center;
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: #fff;
+      flex: 0 0 auto;
+    }
+    .wa .icon { background: #6e9ea0; }
+    .mail .icon { background: #c9a96f; }
+    .text {
+      min-width: 0;
+    }
+    .title {
+      font-size: 1rem;
+      font-weight: 700;
+      margin: 0 0 3px 0;
+      color: #3d322d;
+    }
+    .meta {
+      font-size: 0.94rem;
+      color: #6a5d54;
+      margin: 0;
+      word-break: break-word;
+    }
+    .arrow {
+      font-size: 1.2rem;
+      color: #8c7b6e;
+      flex: 0 0 auto;
+    }
+    .footer {
+      padding: 0 30px 32px;
+      font-size: 0.85rem;
+      color: #8c7b6e;
+      line-height: 1.5;
+    }
+    @media (max-width: 480px) {
+      .card {
+        min-height: auto;
+      }
+      h1 {
+        font-size: 1.8rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <section class="top">
+      <div class="accent"></div>
+      <h1>Ana Paula Iannuzzo Fonseca</h1>
+      <p class="sub">Psicopedagogia e aulas de reforço</p>
+      <ul class="details">
+        <li>Ex-aluna Pueri (do 1° ano do Fundamental I ao 3° ano do Ensino Médio)</li>
+        <li>Formada pela USP</li>
+      </ul>
+    </section>
+
+    <section class="section">
+      <div class="label">Contato</div>
+      <div class="contact">
+        <a class="button wa" href="https://wa.me/5511941305203" target="_blank" rel="noopener noreferrer">
+          <div class="button-left">
+            <div class="icon">W</div>
+            <div class="text">
+              <p class="title">WhatsApp</p>
+              <p class="meta">(11) 94130-5203</p>
+            </div>
+          </div>
+          <div class="arrow">→</div>
+        </a>
+
+        <a class="button mail" href="mailto:apff78@icloud.com">
+          <div class="button-left">
+            <div class="icon">@</div>
+            <div class="text">
+              <p class="title">E-mail</p>
+              <p class="meta">apff78@icloud.com</p>
+            </div>
+          </div>
+          <div class="arrow">→</div>
+        </a>
+      </div>
+    </section>
+
+    <div class="footer">
+    </div>
+  </main>
+</body>
+</html>
